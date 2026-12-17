@@ -92,8 +92,7 @@ Tested on 3 sequential target points with tolerance = 0.1 m, timeout = 20.0 s:
 
 # AI Assistance Disclosure
 
-- Step 1: PyBullet setup were developed with assistance from Claude.
-- Step 2: discussed the control maths(Euclidean distance, Clamping and limits), command line arguments, error handling and debugging with claude and ChatGPT and  Antigravity.
+Discussed the control maths(Euclidean distance, Clamping and limits), command line arguments, error handling and debugging with claude and ChatGPT and  Antigravity.
 
 
 ## Author
